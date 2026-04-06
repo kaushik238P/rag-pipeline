@@ -1,0 +1,29 @@
+RAG stands for Retrieval Augmented Generation.
+RAG retrieves relevant documents from a knowledge base before generating an answer.
+RAG helps LLMs answer questions about private or recent data they were not trained on.
+RAG uses vector embeddings to find semantically similar content.
+RAG is different from fine tuning because it does not change the model weights.
+
+AI Agents are systems that can plan and take actions autonomously to complete a goal.
+AI Agents use tools like search, calculators, and code execution to solve problems.
+AI Agents follow a loop of observe, think, act, and repeat until the task is done.
+The ReAct pattern stands for Reasoning and Acting used in AI agent design.
+LangChain provides prebuilt agent frameworks for building AI agents quickly.
+
+LangChain is a Python framework for building LLM powered applications.
+LangChain provides chains, memory, agents, and retrieval components.
+LangChain connects LLMs to external tools and data sources easily.
+LangChain uses LCEL which stands for LangChain Expression Language.
+LangChain works with models like OpenAI, Anthropic Claude, and Ollama.
+
+Fine tuning trains an existing model on custom data to change its behavior.
+Fine tuning requires labeled data and significant compute resources.
+LoRA and QLoRA are popular fine tuning techniques that reduce compute requirements.
+Fine tuning is best when you need the model to learn a specific style or domain.
+RAG is preferred over fine tuning when your data changes frequently.
+
+Prompt engineering is the skill of writing effective instructions for LLMs.
+Zero shot prompting gives the LLM a task with no examples.
+Few shot prompting gives the LLM examples before the actual task.
+Chain of thought prompting asks the LLM to think step by step.
+System prompts set the personality and behaviour of the LLM.
